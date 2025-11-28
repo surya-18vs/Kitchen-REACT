@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@keyframes bgMove {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 200% 0;
+  }
+}
+
+.animate-bgMove {
+  animation: bgMove 10s linear infinite;
+}
